@@ -1,0 +1,6 @@
+{
+  "name": "汉墓千秋",
+  "description": "一个关于汉代丧葬文化、随葬明器与彼岸世界生命理想的沉浸式主题网站。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

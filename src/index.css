@@ -1,0 +1,91 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@300;400;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Noto Serif SC", serif;
+  --font-fangsong: "FangSong", "仿宋", "STFangsong", "华文仿宋", serif;
+  --color-gold-light: #F6E2B9;
+  --color-gold-base: #DFBA73;
+  --color-gold-dark: #C5A86B;
+  --color-gold-deep: #8E7037;
+  --color-brown-darkest: #0D0703;
+  --color-brown-dark: #1A0F0A;
+  --color-brown-medium: #2C1A11;
+  --color-brown-light: #3D261A;
+}
+
+/* Custom styles for historical atmosphere */
+body {
+  background-color: #0D0703;
+  color: #DFBA73;
+  font-family: "Noto Serif SC", serif;
+  overflow-x: hidden;
+  margin: 0;
+  padding: 0;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #0D0703;
+}
+::-webkit-scrollbar-thumb {
+  background: #2C1A11;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #DFBA73;
+}
+
+/* Classical Chinese text layout helper */
+.writing-vertical {
+  writing-mode: vertical-rl;
+  text-orientation: mixed;
+}
+
+/* Glowing gold text shadow */
+.gold-glow {
+  text-shadow: 0 0 10px rgba(223, 186, 115, 0.4);
+}
+
+.gold-glow-strong {
+  text-shadow: 0 0 18px rgba(223, 186, 115, 0.7);
+}
+
+/* Bold FangSong font style with fallbacks */
+.font-fangsong {
+  font-family: "FangSong", "仿宋", "STFangsong", "华文仿宋", serif;
+  font-weight: bold;
+}
+
+/* Ambient pulse animation */
+@keyframes goldPulse {
+  0%, 100% {
+    opacity: 0.5;
+    text-shadow: 0 0 4px rgba(223, 186, 115, 0.2);
+  }
+  50% {
+    opacity: 1;
+    text-shadow: 0 0 12px rgba(223, 186, 115, 0.6);
+  }
+}
+
+.animate-gold-pulse {
+  animation: goldPulse 3s infinite ease-in-out;
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+.animate-float {
+  animation: float 4s infinite ease-in-out;
+}
+
